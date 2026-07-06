@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 760 268" role="img" aria-labelledby="f1t f1d">
+      <title id="f1t">The conservation loop</title>
+      <desc id="f1d">Generators mint coins via signed meter proof; the ledger issues them; the economy circulates them; redemption burns them, and delivery capacity is freed to mint again.</desc>
+      <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M2 1.5L8 5L2 8.5" fill="none" stroke="context-stroke" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+      <g>
+        <rect x="18" y="70" width="158" height="64" rx="10" fill="#E7F4EF" stroke="#1D8A6E" stroke-width="1"/>
+        <text x="97" y="97" text-anchor="middle" font-family="'Space Grotesk',sans-serif" font-size="16" font-weight="500" fill="#0E5C48">Generators</text>
+        <text x="97" y="117" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#1D8A6E">signed meter proof</text>
+      </g>
+      <g>
+        <rect x="212" y="70" width="158" height="64" rx="10" fill="#EFEFE8" stroke="#4A544E" stroke-width="1"/>
+        <text x="291" y="97" text-anchor="middle" font-family="'Space Grotesk',sans-serif" font-size="16" font-weight="500" fill="#1B2620">Ledger</text>
+        <text x="291" y="117" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#78817B">mints on proof</text>
+      </g>
+      <g>
+        <rect x="406" y="70" width="158" height="64" rx="10" fill="#EFEFE8" stroke="#4A544E" stroke-width="1"/>
+        <text x="485" y="97" text-anchor="middle" font-family="'Space Grotesk',sans-serif" font-size="16" font-weight="500" fill="#1B2620">Economy</text>
+        <text x="485" y="117" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#78817B">earn · spend · lend</text>
+      </g>
+      <g>
+        <rect x="600" y="70" width="142" height="64" rx="10" fill="#FBF3E2" stroke="#D98E14" stroke-width="1"/>
+        <text x="671" y="97" text-anchor="middle" font-family="'Space Grotesk',sans-serif" font-size="16" font-weight="500" fill="#9C650B">Redemption</text>
+        <text x="671" y="117" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#B8811A">kWh delivered</text>
+      </g>
+      <line x1="180" y1="102" x2="208" y2="102" stroke="#4A544E" stroke-width="1.4" marker-end="url(#ah)"/>
+      <line x1="374" y1="102" x2="402" y2="102" stroke="#4A544E" stroke-width="1.4" marker-end="url(#ah)"/>
+      <line x1="568" y1="102" x2="596" y2="102" stroke="#4A544E" stroke-width="1.4" marker-end="url(#ah)"/>
+      <path d="M671 138 L671 196 L97 196 L97 140" fill="none" stroke="#9C650B" stroke-width="1.4" marker-end="url(#ah)"/>
+      <text x="384" y="222" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="12.5" fill="#9C650B">claim burned · delivery capacity freed · minted again on next injection</text>
+      <text x="384" y="248" text-anchor="middle" font-family="'Space Grotesk',sans-serif" font-size="13.5" fill="#78817B">outstanding coins ≡ outstanding deliverable kilowatt-hours</text>
+    </svg>

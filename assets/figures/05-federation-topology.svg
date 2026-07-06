@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 760 336" role="img" aria-labelledby="f5t f5d">
+      <title id="f5t">Federation topology</title>
+      <desc id="f5d">Many local federations of different kinds connected by exchange bridges, with one community forking away from its federation — there is no central node.</desc>
+      <line x1="120" y1="94" x2="300" y2="64" stroke="#B8B8AA" stroke-width="1" stroke-dasharray="4 5"/>
+      <line x1="300" y1="64" x2="500" y2="94" stroke="#B8B8AA" stroke-width="1" stroke-dasharray="4 5"/>
+      <line x1="500" y1="94" x2="660" y2="74" stroke="#B8B8AA" stroke-width="1" stroke-dasharray="4 5"/>
+      <line x1="120" y1="94" x2="200" y2="224" stroke="#B8B8AA" stroke-width="1" stroke-dasharray="4 5"/>
+      <line x1="300" y1="64" x2="430" y2="234" stroke="#B8B8AA" stroke-width="1" stroke-dasharray="4 5"/>
+      <line x1="500" y1="94" x2="430" y2="234" stroke="#B8B8AA" stroke-width="1" stroke-dasharray="4 5"/>
+      <line x1="200" y1="224" x2="430" y2="234" stroke="#B8B8AA" stroke-width="1" stroke-dasharray="4 5"/>
+      <line x1="430" y1="234" x2="620" y2="214" stroke="#B8B8AA" stroke-width="1" stroke-dasharray="4 5"/>
+      <line x1="660" y1="74" x2="620" y2="214" stroke="#B8B8AA" stroke-width="1" stroke-dasharray="4 5"/>
+      <circle cx="120" cy="94" r="40" fill="#E7F4EF" stroke="#1D8A6E" stroke-width="1"/>
+      <text x="120" y="99" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#0E5C48">co-op</text>
+      <circle cx="300" cy="64" r="44" fill="#E7F4EF" stroke="#1D8A6E" stroke-width="1"/>
+      <text x="300" y="69" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#0E5C48">retailer</text>
+      <circle cx="500" cy="94" r="40" fill="#E7F4EF" stroke="#1D8A6E" stroke-width="1"/>
+      <text x="500" y="99" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#0E5C48">precinct</text>
+      <circle cx="660" cy="74" r="34" fill="#E7F4EF" stroke="#1D8A6E" stroke-width="1"/>
+      <text x="660" y="79" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#0E5C48">campus</text>
+      <circle cx="200" cy="224" r="46" fill="#E7F4EF" stroke="#1D8A6E" stroke-width="1"/>
+      <text x="200" y="222" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#0E5C48">island</text>
+      <text x="200" y="237" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#0E5C48">grid</text>
+      <circle cx="430" cy="234" r="42" fill="#E7F4EF" stroke="#1D8A6E" stroke-width="1"/>
+      <text x="430" y="239" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#0E5C48">microgrid</text>
+      <circle cx="620" cy="214" r="36" fill="#E7F4EF" stroke="#1D8A6E" stroke-width="1"/>
+      <text x="620" y="219" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#0E5C48">co-op</text>
+      <path d="M452 271 Q480 300 518 302" fill="none" stroke="#BE5B36" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#ah3)"/>
+      <circle cx="552" cy="302" r="27" fill="none" stroke="#BE5B36" stroke-width="1.2" stroke-dasharray="5 4"/>
+      <text x="552" y="307" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#BE5B36">fork</text>
+      <text x="120" y="316" font-family="'IBM Plex Mono',monospace" font-size="12.5" fill="#78817B">dashed lines: exchange bridges · dashed circle: a community exercising exit</text>
+    </svg>

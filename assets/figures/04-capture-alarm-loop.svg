@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 760 330" role="img" aria-labelledby="f4t f4d">
+      <title id="f4t">The capture alarm loop</title>
+      <desc id="f4d">A balancing loop: over-minting drains deliverability, failures become visible, holders exit or fork, making capture unprofitable and deterring the attempt.</desc>
+      <defs><marker id="ah3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M2 1.5L8 5L2 8.5" fill="none" stroke="context-stroke" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+      <rect x="285" y="28" width="190" height="34" rx="8" fill="#F9EDE7" stroke="#BE5B36" stroke-width="1"/>
+      <text x="380" y="49" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#7A3418">capture attempt: over-mint</text>
+      <rect x="545" y="141" width="190" height="34" rx="8" fill="#F9EDE7" stroke="#BE5B36" stroke-width="1"/>
+      <text x="640" y="162" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#7A3418">deliverability drains</text>
+      <rect x="285" y="254" width="190" height="34" rx="8" fill="#F9EDE7" stroke="#BE5B36" stroke-width="1"/>
+      <text x="380" y="275" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#7A3418">failures visible to all</text>
+      <rect x="25" y="141" width="190" height="34" rx="8" fill="#F9EDE7" stroke="#BE5B36" stroke-width="1"/>
+      <text x="120" y="162" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#7A3418">holders exit or fork</text>
+      <path d="M470 62 Q620 80 640 137" fill="none" stroke="#BE5B36" stroke-width="1.3" marker-end="url(#ah3)"/>
+      <path d="M640 179 Q620 240 478 262" fill="none" stroke="#BE5B36" stroke-width="1.3" marker-end="url(#ah3)"/>
+      <path d="M282 262 Q140 240 120 181" fill="none" stroke="#BE5B36" stroke-width="1.3" marker-end="url(#ah3)"/>
+      <path d="M120 137 Q140 75 282 52" fill="none" stroke="#BE5B36" stroke-width="1.3" marker-end="url(#ah3)"/>
+      <text x="380" y="164" text-anchor="middle" font-family="'Space Grotesk',sans-serif" font-size="21" font-weight="700" fill="#BE5B36">B2</text>
+      <text x="380" y="316" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="12.5" fill="#BE5B36">balancing · capture drains the thing capture wanted</text>
+    </svg>

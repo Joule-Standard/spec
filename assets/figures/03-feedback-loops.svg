@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 760 344" role="img" aria-labelledby="f3t f3d">
+      <title id="f3t">The two load-bearing feedback loops</title>
+      <desc id="f3d">A balancing loop in which redemption arbitrage defends the peg, and a reinforcing loop in which demurrage funds the reserve that makes holding coins safe.</desc>
+      <defs><marker id="ah2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M2 1.5L8 5L2 8.5" fill="none" stroke="context-stroke" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+      <line x1="380" y1="24" x2="380" y2="300" stroke="#DCDCD2" stroke-width="1"/>
+
+      <rect x="116" y="28" width="140" height="34" rx="8" fill="#EFEFE8" stroke="#4A544E" stroke-width="1"/>
+      <text x="186" y="49" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#1B2620">coin price dips</text>
+      <rect x="230" y="141" width="140" height="34" rx="8" fill="#EFEFE8" stroke="#4A544E" stroke-width="1"/>
+      <text x="300" y="162" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#1B2620">redemptions rise</text>
+      <rect x="116" y="254" width="140" height="34" rx="8" fill="#EFEFE8" stroke="#4A544E" stroke-width="1"/>
+      <text x="186" y="275" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#1B2620">coins burned</text>
+      <rect x="22" y="141" width="140" height="34" rx="8" fill="#EFEFE8" stroke="#4A544E" stroke-width="1"/>
+      <text x="92" y="162" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#1B2620">supply tightens</text>
+      <path d="M234 64 Q298 78 300 137" fill="none" stroke="#4A544E" stroke-width="1.3" marker-end="url(#ah2)"/>
+      <path d="M300 179 Q300 246 244 258" fill="none" stroke="#4A544E" stroke-width="1.3" marker-end="url(#ah2)"/>
+      <path d="M112 264 Q66 246 90 181" fill="none" stroke="#4A544E" stroke-width="1.3" marker-end="url(#ah2)"/>
+      <path d="M90 137 Q70 68 112 50" fill="none" stroke="#4A544E" stroke-width="1.3" marker-end="url(#ah2)"/>
+      <text x="192" y="164" text-anchor="middle" font-family="'Space Grotesk',sans-serif" font-size="21" font-weight="700" fill="#0E5C48">B1</text>
+      <text x="186" y="322" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="12.5" fill="#0E5C48">balancing · the peg defends itself</text>
+
+      <rect x="496" y="28" width="140" height="34" rx="8" fill="#FBF3E2" stroke="#D98E14" stroke-width="1"/>
+      <text x="566" y="49" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#54430F">coins held</text>
+      <rect x="610" y="141" width="140" height="34" rx="8" fill="#FBF3E2" stroke="#D98E14" stroke-width="1"/>
+      <text x="680" y="162" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#54430F">demurrage paid</text>
+      <rect x="496" y="254" width="140" height="34" rx="8" fill="#FBF3E2" stroke="#D98E14" stroke-width="1"/>
+      <text x="566" y="275" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#54430F">reserve grows</text>
+      <rect x="402" y="141" width="140" height="34" rx="8" fill="#FBF3E2" stroke="#D98E14" stroke-width="1"/>
+      <text x="472" y="162" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#54430F">delivery stays firm</text>
+      <path d="M614 64 Q678 78 680 137" fill="none" stroke="#9C650B" stroke-width="1.3" marker-end="url(#ah2)"/>
+      <path d="M680 179 Q680 246 624 258" fill="none" stroke="#9C650B" stroke-width="1.3" marker-end="url(#ah2)"/>
+      <path d="M492 264 Q446 246 470 181" fill="none" stroke="#9C650B" stroke-width="1.3" marker-end="url(#ah2)"/>
+      <path d="M470 137 Q450 68 492 50" fill="none" stroke="#9C650B" stroke-width="1.3" marker-end="url(#ah2)"/>
+      <text x="572" y="164" text-anchor="middle" font-family="'Space Grotesk',sans-serif" font-size="21" font-weight="700" fill="#9C650B">R1</text>
+      <text x="566" y="322" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="12.5" fill="#9C650B">reinforcing · the reserve flywheel</text>
+    </svg>

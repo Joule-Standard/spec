@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 760 268" role="img" aria-labelledby="f6t f6d">
+      <title id="f6t">The bootstrap loop</title>
+      <desc id="f6d">Prosumers earn joulemark on solar export, spend at local businesses, businesses pay power bills to the anchor retailer which burns the coins; a dashed leak to the fiat world covers taxes.</desc>
+      <defs><marker id="ah4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M2 1.5L8 5L2 8.5" fill="none" stroke="context-stroke" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+      <rect x="300" y="20" width="160" height="44" rx="9" fill="#F9EDE7" stroke="#BE5B36" stroke-width="1"/>
+      <text x="380" y="38" text-anchor="middle" font-family="'Space Grotesk',sans-serif" font-size="14" font-weight="500" fill="#8C3E22">Fiat world</text>
+      <text x="380" y="55" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11" fill="#BE5B36">taxes, at-par conversion</text>
+      <line x1="380" y1="106" x2="380" y2="68" stroke="#BE5B36" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#ah4)"/>
+      <rect x="40" y="110" width="170" height="60" rx="10" fill="#E7F4EF" stroke="#1D8A6E" stroke-width="1"/>
+      <text x="125" y="135" text-anchor="middle" font-family="'Space Grotesk',sans-serif" font-size="15.5" font-weight="500" fill="#0E5C48">Prosumers</text>
+      <text x="125" y="154" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#1D8A6E">earn on export</text>
+      <rect x="295" y="110" width="170" height="60" rx="10" fill="#EFEFE8" stroke="#4A544E" stroke-width="1"/>
+      <text x="380" y="135" text-anchor="middle" font-family="'Space Grotesk',sans-serif" font-size="15.5" font-weight="500" fill="#1B2620">Businesses</text>
+      <text x="380" y="154" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#78817B">accept · pay bills</text>
+      <rect x="550" y="110" width="170" height="60" rx="10" fill="#FBF3E2" stroke="#D98E14" stroke-width="1"/>
+      <text x="635" y="135" text-anchor="middle" font-family="'Space Grotesk',sans-serif" font-size="15.5" font-weight="500" fill="#9C650B">Retailer</text>
+      <text x="635" y="154" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11.5" fill="#B8811A">mints &amp; burns</text>
+      <line x1="214" y1="140" x2="291" y2="140" stroke="#4A544E" stroke-width="1.4" marker-end="url(#ah4)"/>
+      <line x1="469" y1="140" x2="546" y2="140" stroke="#4A544E" stroke-width="1.4" marker-end="url(#ah4)"/>
+      <path d="M635 174 L635 216 L125 216 L125 176" fill="none" stroke="#9C650B" stroke-width="1.4" marker-end="url(#ah4)"/>
+      <text x="380" y="244" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="12.5" fill="#9C650B">bills paid in joulemarks · coins burned · re-minted on the next solar export</text>
+    </svg>

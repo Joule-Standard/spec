@@ -1,0 +1,38 @@
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+
+This work — including SPEC.md, MANIFESTO.md, and all files in assets/figures/ —
+is licensed under the Creative Commons Attribution-ShareAlike 4.0 International
+License.
+
+You are free to:
+  - Share — copy and redistribute the material in any medium or format
+  - Adapt — remix, transform, and build upon the material for any purpose,
+    even commercially
+
+Under the following terms:
+  - Attribution — You must give appropriate credit to "The Joule Standard"
+    project, provide a link to this license, and indicate if changes were
+    made. You may do so in any reasonable manner, but not in any way that
+    suggests the licensor endorses you or your use.
+  - ShareAlike — If you remix, transform, or build upon the material, you
+    must distribute your contributions under the same license as the
+    original.
+  - No additional restrictions — You may not apply legal terms or
+    technological measures that legally restrict others from doing anything
+    the license permits.
+
+Full legal text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+---
+
+Note on naming and conformance (informational, not a separate license term):
+"The Joule Standard" and the conformance mark "Joule Standard–conformant"
+identify adherence to the specification described in SPEC.md, particularly
+its anti-capture constitution (Part V) and its commitment against issuance
+interest for authors and maintainers (see the specification's closing
+appendix). Forks are explicitly encouraged under the terms above; forks
+that alter the monetary core, financing layer, stability layer, or
+governance constitution described in SPEC.md are asked — as a matter of
+intellectual honesty, not license enforcement — to name their currency and
+project distinctly from "the joulemark" and "The Joule Standard," per
+Part V, Section 5.3 of the specification.
