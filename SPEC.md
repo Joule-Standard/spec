@@ -275,8 +275,8 @@ Three actor types close the smallest possible circle. Households with rooftop so
 
 | Actor | Day-one gain |
 |---|---|
-| Prosumer householdsrooftop solar, batteries, EVs | Export earns spendable coins at better effective value than the miserly buyback tariffs most retailers pay (often a third of the retail rate) — value you can explain at a barbecue. |
-| Anchor retailera challenger retailer or community energy trust — not an incumbent | Near-zero customer churn (people holding your energy claims don't switch), interest-free float on outstanding coins, free acquisition through every accepting shop, and forwards as cheap capital for building generation. |
+| Prosumer households (rooftop solar, batteries, EVs) | Export earns spendable coins at better effective value than the miserly buyback tariffs most retailers pay (often a third of the retail rate) — value you can explain at a barbecue. |
+| Anchor retailer (a challenger retailer or community energy trust — not an incumbent) | Near-zero customer churn (people holding your energy claims don't switch), interest-free float on outstanding coins, free acquisition through every accepting shop, and forwards as cheap capital for building generation. |
 | Local businesses | Payment acceptance at ~0% versus 1–2% card interchange, a loyal customer badge, and a guaranteed sink in their own power bill — no stranded balances. |
 
 One number matters more than any other: the retailer must *not* mint 1:1. A kilowatt-hour of intermittent midday solar is not a kilowatt-hour of firm winter-evening delivery; it might mint 0.6 coins, the discount being the market cost of firming it. This is where the coin's "lifecycle cost" lives — as a price, not a formula.
