@@ -184,6 +184,16 @@ Systems thinkers — **Donella Meadows** gave the field its plainest language �
 
 The warning precedent is Bitcoin itself: a system engineered to be trustless re-centralised anyway — into mining pools, core-developer politics, and exchanges — because concentration pressure never sleeps. A serious design treats decentralisation as a maintained property, not a birthright. Five interlocking mechanisms:
 
+**C-1.** **Redemption is sacred, and it is the alarm system.** Fiat capture is invisible because inflation is diffuse. Here, every capture path — over-minting, reserve raiding, crony rates — drains the same reservoir: deliverability. And deliverability is publicly tested millions of times a month by ordinary people paying power bills. Fraud cannot hide in a system where the fraud detector is everyone's monthly bill.
+
+**C-2.** **Transparency by physics.** Every mint event reconciles against grid settlement data that system operators already collect. Coins minted must equal metered injection, cryptographically signed, verifiable by anyone. The books cannot be cooked, because the grid must physically balance — a proof-of-reserves no fiat or crypto system has ever had.
+
+**C-3.** **Separation of powers, staffed by pre-existing rivals.** Meter certification sits with national metrology bodies (independent, already exist everywhere). Solvency audits rotate among adversarial parties. Ledger validators are a different actor set from minters. Reserve custody is multi-signature across parties who professionally distrust one another. Minters post bonds that are automatically slashed on over-issuance. And hard concentration caps: no entity above a fixed share of outstanding mint, ever.
+
+**C-4.** **Constitution-in-code with mandatory exit windows.** Mint-cap formula, demurrage derivation, reserve triggers — all executable, all public. Changing them requires a supermajority plus a long delay before effect, so any holder who dislikes a change can redeem and leave first. That delay is a guillotine over governance: a captured consortium that votes itself favourable rules watches the currency redeem itself to zero during the notice period.
+
+**C-5.** **Forkability: the protocol is open, so there is no throne.** the standard propagates as a protocol — like email or TCP/IP — not as one global currency ruled by one body. Any community stands up its own federation; if a governing consortium rots, the community forks the ledger and walks, taking the network with it. Credible exit disciplines everyone who stays.
+
 ![**Figure 4 — The alarm loop.** Every path to stealing from this system runs through degrading redemption, and degraded redemption is the one thing every participant notices immediately. The theft consumes its own prize before the thief can carry it out the door — which is what deters the attempt (the loop closes as prevention, not just punishment).](assets/figures/04-capture-alarm-loop.svg)
 
 ***Figure 4 — The alarm loop.** Every path to stealing from this system runs through degrading redemption, and degraded redemption is the one thing every participant notices immediately. The theft consumes its own prize before the thief can carry it out the door — which is what deters the attempt (the loop closes as prevention, not just punishment).*
@@ -272,6 +282,14 @@ Three actor types close the smallest possible circle. Households with rooftop so
 One number matters more than any other: the retailer must *not* mint 1:1. A kilowatt-hour of intermittent midday solar is not a kilowatt-hour of firm winter-evening delivery; it might mint 0.6 coins, the discount being the market cost of firming it. This is where the coin's "lifecycle cost" lives — as a price, not a formula.
 
 ### 7.3  The four ordering rules
+
+**O-1.** **Sink before faucet.** Grow redemption capacity (bills, EV charging, supplier payments) ahead of acceptance volume. Cap each business's joulemark intake near its own bill-sized flow until the sink widens.
+
+**O-2.** **Hedge before mint.** Outstanding coins never exceed the retailer's hedged firm position. On day one the strategic reserve is empty — the retailer's existing hedge book is the seed reserve, and mint cap equals hedge cover, externally audited from the first coin.
+
+**O-3.** **Proportionate regulation, engaged early.** At MVP scale the instrument genuinely is closed-loop stored value — small balances, a single redeemer, no investment expectation — and should be regulated as such, graduating into derivatives and clearing regimes as its risk profile actually grows into those categories. Enter regulatory sandboxes voluntarily and invite supervision: a project that requests oversight is difficult to mischaracterise.
+
+**O-4.** **Audit before scale.** The single-retailer MVP is a tolerable single point of failure only if its mint-cap reconciliation is published from day one. That audit habit is the embryo of the consortium; the moment a second retailer joins and coins clear between them, the single point of failure dissolves.
 
 ### 7.4  Known failure modes
 
