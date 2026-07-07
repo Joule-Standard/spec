@@ -1,0 +1,33 @@
+name: Bump site to new tag
+
+# Releasing a new spec version is just: tag this repo. This workflow bumps
+# the pinned ref in Joule-Standard/site's .spec-ref and pushes it — which
+# triggers Cloudflare's own git-integrated build/deploy for that repo. See
+# joulestandard-site/README.md for the full pipeline.
+on:
+  push:
+    tags:
+      - "v*"
+
+jobs:
+  bump:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout site repo
+        uses: actions/checkout@v4
+        with:
+          repository: Joule-Standard/site
+          token: ${{ secrets.SITE_REPO_TOKEN }}
+
+      - name: Bump .spec-ref to ${{ github.ref_name }}
+        run: |
+          echo "${{ github.ref_name }}" > .spec-ref
+          if git diff --quiet .spec-ref; then
+            echo "No change (site already pinned to ${{ github.ref_name }})."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add .spec-ref
+          git commit -m "Bump pinned spec ref to ${{ github.ref_name }}"
+          git push
