@@ -22,7 +22,7 @@ Nothing in this specification requires new physics or unproven technology. Every
 
 ## Status
 
-**v0.1.0 — draft for public comment.** This is a first complete draft, not a finished standard. Appendix D of the spec lists what's genuinely unsolved. Attacks, corrections, and forks are the point — see [CONTRIBUTING.md](CONTRIBUTING.md).
+**v0.3.1 — draft for public comment.** This is a first complete draft, not a finished standard. Appendix D of the spec lists what's genuinely unsolved. Attacks, corrections, and forks are the point — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Repository structure
 
@@ -36,7 +36,7 @@ LICENSE                       CC BY-SA 4.0
 
 ## Naming and forking
 
-**The Joule Standard** is the protocol. Currencies built on it belong to the communities that deploy them, and each should name its own — *Waiheke Watts, a Joule Standard currency*; *Bayern-Joule, konform mit dem Joule Standard*. Forking is not tolerated here — it is the propagation mechanism. See Part V, §5.3 of the spec.
+**The Joule Standard** is the protocol. Currencies built on it belong to the communities that deploy them, and each should name its own — *Waiheke Watts, a Joule Standard currency*; *Bayern-Joule, konform mit dem Joule Standard*. Forking is not tolerated here — it is the propagation mechanism. See Part V, §5.4 of the spec.
 
 The only mark this project asks anyone to respect is a conformance mark — "Joule Standard–conformant" — reserved for implementations that pass the reconciliation audit described in Part V. Nobody owns the name; the audit is what's earned.
 

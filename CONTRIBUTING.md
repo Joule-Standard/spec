@@ -4,13 +4,13 @@ This document is meant to be attacked, forked, and improved. If you're here to p
 
 ## The spirit of this project
 
-The Joule Standard is designed so that no single party — including its authors — can ever control it. That principle applies to this repository too. There is no committee whose approval you need to fork this work; the [CC BY-SA 4.0 licence](LICENSE) exists precisely so you don't have to ask. If you disagree with a design decision strongly enough, the correct response is not to open a polite issue and wait — it's to fork the spec, build your version, and let the better design win by adoption. Section 5.3 of the spec calls this "the propagation mechanism," not a failure mode.
+The Joule Standard is designed so that no single party — including its authors — can ever control it. That principle applies to this repository too. There is no committee whose approval you need to fork this work; the [CC BY-SA 4.0 licence](LICENSE) exists precisely so you don't have to ask. If you disagree with a design decision strongly enough, the correct response is not to open a polite issue and wait — it's to fork the spec, build your version, and let the better design win by adoption. Section 5.4 of the spec calls this "the propagation mechanism," not a failure mode.
 
 That said, most improvements don't need a fork — they need a conversation first. Here's how to have it.
 
 ## Ways to contribute
 
-**Find a hole in the design.** The spec has an entire appendix (Appendix A, "Anticipated objections") devoted to attacks the authors already saw coming, and another (Appendix D... err, the open-problems section) listing what's genuinely unsolved. If you have a sharper attack than what's already there, or a fix for something in the open-problems list, open an issue with the tag `design-critique`. Strongest attacks earn a place in Appendix A, credited to you by name if you want it.
+**Find a hole in the design.** The spec has an entire appendix (Appendix A, "Anticipated objections") devoted to attacks the authors already saw coming, and another (Part VIII, "Open problems") listing what's genuinely unsolved. If you have a sharper attack than what's already there, or a fix for something in the open-problems list, open an issue with the tag `design-critique`. Strongest attacks earn a place in Appendix A, credited to you by name if you want it.
 
 **Bring domain expertise the spec is missing.** This document was drafted by someone with a chemical/process engineering background working with an AI collaborator — which means it is confident about thermodynamics and conservation laws, and genuinely under-informed about certain things: securities law in jurisdictions outside New Zealand, grid operations outside the New Zealand/Australian market design, and the practical mechanics of running a metering-authority certification body. If you have that expertise, your review is worth more than most code contributions.
 

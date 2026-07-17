@@ -44,4 +44,4 @@ The ask is: **fork it.** Read the specification. Attack it — the objections ap
 
 ---
 
-*Energy Is Honest · companion essay to the Joule Standard specification v0.1.0 · [joulestandard.org](https://joulestandard.org) · CC BY-SA 4.0*
+*Energy Is Honest · companion essay to the Joule Standard specification v0.3.1 · [joulestandard.org](https://joulestandard.org) · CC BY-SA 4.0*
